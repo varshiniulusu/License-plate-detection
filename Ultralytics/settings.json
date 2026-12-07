@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\ulusu\\OneDrive\\Documents\\ChatGPT\\datasets",
+  "weights_dir": "C:\\Users\\ulusu\\OneDrive\\Documents\\ChatGPT\\New project\\weights",
+  "runs_dir": "C:\\Users\\ulusu\\OneDrive\\Documents\\ChatGPT\\New project\\runs",
+  "uuid": "914fd1c7d5551d7018e05d23ec92da2fc8d6b5fca9860af90a0ae73a73f1e57c",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

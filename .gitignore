@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+models/ocr/
+database/
+outputs/
+runs/
+dataset/raw/
+dataset/*.zip
+.cache/
+Ultralytics/
+dataset/prepared/
+*.db
+.pytest_cache/
+
